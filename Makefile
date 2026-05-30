@@ -17,10 +17,10 @@ mutate_fast:
 	mutmut run --since $(shell git merge-base main HEAD)
 
 htmlcov:
-	pytest --cov=billing --cov-report=html
+	pytest --cov=billing --cov-branch --cov-report=html
 
 results:
 	mutmut results
 
 clean:
-	rm -rf .mutmut_cache htmlcov .coverage
+	rm -rf .mutmut-cache .mutmut_cache htmlcov .coverage

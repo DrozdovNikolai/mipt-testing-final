@@ -1,0 +1,914 @@
+{
+  "tool": "mutmut",
+  "version": "2.5.1",
+  "note": "Generated from .mutmut-cache because mutmut 2.5.1 does not support `mutmut results json`.",
+  "summary": {
+    "total": 107,
+    "killed": 103,
+    "survived": 3,
+    "suspicious": 1,
+    "timeout": 0,
+    "status_counts": {
+      "ok_killed": 103,
+      "ok_suspicious": 1,
+      "bad_survived": 3
+    },
+    "mutation_score": 96.26
+  },
+  "mutants": [
+    {
+      "id": 1,
+      "file": "billing/calculator.py",
+      "line_number": 9,
+      "line": "TAX_RATE: float = 0.21",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 2,
+      "file": "billing/calculator.py",
+      "line_number": 9,
+      "line": "TAX_RATE: float = 0.21",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 3,
+      "file": "billing/calculator.py",
+      "line_number": 10,
+      "line": "BOOKING_FEE_PER_TICKET: float = 0.50",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 4,
+      "file": "billing/calculator.py",
+      "line_number": 10,
+      "line": "BOOKING_FEE_PER_TICKET: float = 0.50",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 5,
+      "file": "billing/calculator.py",
+      "line_number": 11,
+      "line": "LOYALTY_POINT_RATE: float = 0.02",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 6,
+      "file": "billing/calculator.py",
+      "line_number": 11,
+      "line": "LOYALTY_POINT_RATE: float = 0.02",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 7,
+      "file": "billing/calculator.py",
+      "line_number": 14,
+      "line": "    \"EUR\": 1.0,",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 8,
+      "file": "billing/calculator.py",
+      "line_number": 14,
+      "line": "    \"EUR\": 1.0,",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 9,
+      "file": "billing/calculator.py",
+      "line_number": 15,
+      "line": "    \"USD\": 0.92,",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 10,
+      "file": "billing/calculator.py",
+      "line_number": 15,
+      "line": "    \"USD\": 0.92,",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 11,
+      "file": "billing/calculator.py",
+      "line_number": 16,
+      "line": "    \"GBP\": 1.15,",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 12,
+      "file": "billing/calculator.py",
+      "line_number": 16,
+      "line": "    \"GBP\": 1.15,",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 13,
+      "file": "billing/calculator.py",
+      "line_number": 17,
+      "line": "}",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 14,
+      "file": "billing/calculator.py",
+      "line_number": 20,
+      "line": "    \"SPORT10\": 0.10,",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 15,
+      "file": "billing/calculator.py",
+      "line_number": 20,
+      "line": "    \"SPORT10\": 0.10,",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 16,
+      "file": "billing/calculator.py",
+      "line_number": 21,
+      "line": "    \"NEWUSER5\": 0.05,",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 17,
+      "file": "billing/calculator.py",
+      "line_number": 21,
+      "line": "    \"NEWUSER5\": 0.05,",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 18,
+      "file": "billing/calculator.py",
+      "line_number": 22,
+      "line": "    \"BLACKFRIDAY\": 0.25,",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 19,
+      "file": "billing/calculator.py",
+      "line_number": 22,
+      "line": "    \"BLACKFRIDAY\": 0.25,",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 20,
+      "file": "billing/calculator.py",
+      "line_number": 23,
+      "line": "}",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 21,
+      "file": "billing/calculator.py",
+      "line_number": 26,
+      "line": "    return float(Decimal(str(value)).quantize(Decimal(\"0.01\"), rounding=ROUND_HALF_UP))",
+      "index": 0,
+      "status": "ok_suspicious"
+    },
+    {
+      "id": 22,
+      "file": "billing/calculator.py",
+      "line_number": 30,
+      "line": "    if net < 0:",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 23,
+      "file": "billing/calculator.py",
+      "line_number": 30,
+      "line": "    if net < 0:",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 24,
+      "file": "billing/calculator.py",
+      "line_number": 31,
+      "line": "        raise ValueError(\"net must be non‑negative\")",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 25,
+      "file": "billing/calculator.py",
+      "line_number": 32,
+      "line": "    return _round(net * (1 + TAX_RATE))",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 26,
+      "file": "billing/calculator.py",
+      "line_number": 32,
+      "line": "    return _round(net * (1 + TAX_RATE))",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 27,
+      "file": "billing/calculator.py",
+      "line_number": 32,
+      "line": "    return _round(net * (1 + TAX_RATE))",
+      "index": 2,
+      "status": "ok_killed"
+    },
+    {
+      "id": 28,
+      "file": "billing/calculator.py",
+      "line_number": 36,
+      "line": "    disc = COUPON_CODES.get(coupon.upper() if coupon else \"\", 0.0)",
+      "index": 0,
+      "status": "bad_survived"
+    },
+    {
+      "id": 29,
+      "file": "billing/calculator.py",
+      "line_number": 36,
+      "line": "    disc = COUPON_CODES.get(coupon.upper() if coupon else \"\", 0.0)",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 30,
+      "file": "billing/calculator.py",
+      "line_number": 36,
+      "line": "    disc = COUPON_CODES.get(coupon.upper() if coupon else \"\", 0.0)",
+      "index": 2,
+      "status": "ok_killed"
+    },
+    {
+      "id": 31,
+      "file": "billing/calculator.py",
+      "line_number": 37,
+      "line": "    return _round(gross * (1 - disc))",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 32,
+      "file": "billing/calculator.py",
+      "line_number": 37,
+      "line": "    return _round(gross * (1 - disc))",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 33,
+      "file": "billing/calculator.py",
+      "line_number": 37,
+      "line": "    return _round(gross * (1 - disc))",
+      "index": 2,
+      "status": "ok_killed"
+    },
+    {
+      "id": 34,
+      "file": "billing/calculator.py",
+      "line_number": 41,
+      "line": "    if qty <= 0:",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 35,
+      "file": "billing/calculator.py",
+      "line_number": 41,
+      "line": "    if qty <= 0:",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 36,
+      "file": "billing/calculator.py",
+      "line_number": 42,
+      "line": "        raise ValueError(\"qty must be positive\")",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 37,
+      "file": "billing/calculator.py",
+      "line_number": 43,
+      "line": "    return _round(unit_price * qty)",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 38,
+      "file": "billing/calculator.py",
+      "line_number": 47,
+      "line": "    return _round(BOOKING_FEE_PER_TICKET * qty)",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 39,
+      "file": "billing/calculator.py",
+      "line_number": 51,
+      "line": "    subtotal = compute_subtotal(unit_price, qty)",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 40,
+      "file": "billing/calculator.py",
+      "line_number": 52,
+      "line": "    gross = price_with_tax(subtotal + booking_fee(qty))",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 41,
+      "file": "billing/calculator.py",
+      "line_number": 52,
+      "line": "    gross = price_with_tax(subtotal + booking_fee(qty))",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 42,
+      "file": "billing/calculator.py",
+      "line_number": 57,
+      "line": "    return code.upper() in COUPON_CODES",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 43,
+      "file": "billing/calculator.py",
+      "line_number": 61,
+      "line": "    if parts <= 0:",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 44,
+      "file": "billing/calculator.py",
+      "line_number": 61,
+      "line": "    if parts <= 0:",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 45,
+      "file": "billing/calculator.py",
+      "line_number": 62,
+      "line": "        raise ValueError(\"parts must be > 0\")",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 46,
+      "file": "billing/calculator.py",
+      "line_number": 63,
+      "line": "    part = _round(total / parts)",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 47,
+      "file": "billing/calculator.py",
+      "line_number": 63,
+      "line": "    part = _round(total / parts)",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 48,
+      "file": "billing/calculator.py",
+      "line_number": 64,
+      "line": "    amounts = [part] * parts",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 49,
+      "file": "billing/calculator.py",
+      "line_number": 64,
+      "line": "    amounts = [part] * parts",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 50,
+      "file": "billing/calculator.py",
+      "line_number": 65,
+      "line": "    diff = _round(total - sum(amounts))",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 51,
+      "file": "billing/calculator.py",
+      "line_number": 65,
+      "line": "    diff = _round(total - sum(amounts))",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 52,
+      "file": "billing/calculator.py",
+      "line_number": 66,
+      "line": "    amounts[-1] = _round(amounts[-1] + diff)",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 53,
+      "file": "billing/calculator.py",
+      "line_number": 66,
+      "line": "    amounts[-1] = _round(amounts[-1] + diff)",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 54,
+      "file": "billing/calculator.py",
+      "line_number": 66,
+      "line": "    amounts[-1] = _round(amounts[-1] + diff)",
+      "index": 2,
+      "status": "ok_killed"
+    },
+    {
+      "id": 55,
+      "file": "billing/calculator.py",
+      "line_number": 66,
+      "line": "    amounts[-1] = _round(amounts[-1] + diff)",
+      "index": 3,
+      "status": "ok_killed"
+    },
+    {
+      "id": 56,
+      "file": "billing/calculator.py",
+      "line_number": 66,
+      "line": "    amounts[-1] = _round(amounts[-1] + diff)",
+      "index": 4,
+      "status": "ok_killed"
+    },
+    {
+      "id": 57,
+      "file": "billing/calculator.py",
+      "line_number": 66,
+      "line": "    amounts[-1] = _round(amounts[-1] + diff)",
+      "index": 5,
+      "status": "ok_killed"
+    },
+    {
+      "id": 58,
+      "file": "billing/calculator.py",
+      "line_number": 71,
+      "line": "    rate = SUPPORTED_CURRENCIES.get(to.upper())",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 59,
+      "file": "billing/calculator.py",
+      "line_number": 72,
+      "line": "    if rate is None:",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 60,
+      "file": "billing/calculator.py",
+      "line_number": 73,
+      "line": "        raise KeyError(f\"Unsupported currency {to}\")",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 61,
+      "file": "billing/calculator.py",
+      "line_number": 74,
+      "line": "    return _round(amount_eur / rate)",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 62,
+      "file": "billing/calculator.py",
+      "line_number": 82,
+      "line": "    if not 0 <= percentage <= 1:",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 63,
+      "file": "billing/calculator.py",
+      "line_number": 82,
+      "line": "    if not 0 <= percentage <= 1:",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 64,
+      "file": "billing/calculator.py",
+      "line_number": 82,
+      "line": "    if not 0 <= percentage <= 1:",
+      "index": 2,
+      "status": "ok_killed"
+    },
+    {
+      "id": 65,
+      "file": "billing/calculator.py",
+      "line_number": 82,
+      "line": "    if not 0 <= percentage <= 1:",
+      "index": 3,
+      "status": "ok_killed"
+    },
+    {
+      "id": 66,
+      "file": "billing/calculator.py",
+      "line_number": 82,
+      "line": "    if not 0 <= percentage <= 1:",
+      "index": 4,
+      "status": "ok_killed"
+    },
+    {
+      "id": 67,
+      "file": "billing/calculator.py",
+      "line_number": 83,
+      "line": "        raise ValueError(\"percentage 0..1\")",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 68,
+      "file": "billing/calculator.py",
+      "line_number": 84,
+      "line": "    return _round(total_paid * percentage)",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 69,
+      "file": "billing/calculator.py",
+      "line_number": 88,
+      "line": "    if qty >= 20:",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 70,
+      "file": "billing/calculator.py",
+      "line_number": 88,
+      "line": "    if qty >= 20:",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 71,
+      "file": "billing/calculator.py",
+      "line_number": 89,
+      "line": "        return 0.15",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 72,
+      "file": "billing/calculator.py",
+      "line_number": 90,
+      "line": "    elif qty >= 10:",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 73,
+      "file": "billing/calculator.py",
+      "line_number": 90,
+      "line": "    elif qty >= 10:",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 74,
+      "file": "billing/calculator.py",
+      "line_number": 91,
+      "line": "        return 0.08",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 75,
+      "file": "billing/calculator.py",
+      "line_number": 92,
+      "line": "    return 0.0",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 76,
+      "file": "billing/calculator.py",
+      "line_number": 96,
+      "line": "    subtotal = compute_subtotal(unit_price, qty)",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 77,
+      "file": "billing/calculator.py",
+      "line_number": 97,
+      "line": "    discount = bulk_discount(qty)",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 78,
+      "file": "billing/calculator.py",
+      "line_number": 98,
+      "line": "    subtotal = _round(subtotal * (1 - discount))",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 79,
+      "file": "billing/calculator.py",
+      "line_number": 98,
+      "line": "    subtotal = _round(subtotal * (1 - discount))",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 80,
+      "file": "billing/calculator.py",
+      "line_number": 98,
+      "line": "    subtotal = _round(subtotal * (1 - discount))",
+      "index": 2,
+      "status": "ok_killed"
+    },
+    {
+      "id": 81,
+      "file": "billing/calculator.py",
+      "line_number": 98,
+      "line": "    subtotal = _round(subtotal * (1 - discount))",
+      "index": 3,
+      "status": "ok_killed"
+    },
+    {
+      "id": 82,
+      "file": "billing/calculator.py",
+      "line_number": 103,
+      "line": "    tax = _round(net * TAX_RATE)",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 83,
+      "file": "billing/calculator.py",
+      "line_number": 103,
+      "line": "    tax = _round(net * TAX_RATE)",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 84,
+      "file": "billing/calculator.py",
+      "line_number": 108,
+      "line": "    return tax_num.startswith(\"LV\") and len(tax_num) == 12",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 85,
+      "file": "billing/calculator.py",
+      "line_number": 108,
+      "line": "    return tax_num.startswith(\"LV\") and len(tax_num) == 12",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 86,
+      "file": "billing/calculator.py",
+      "line_number": 108,
+      "line": "    return tax_num.startswith(\"LV\") and len(tax_num) == 12",
+      "index": 2,
+      "status": "ok_killed"
+    },
+    {
+      "id": 87,
+      "file": "billing/calculator.py",
+      "line_number": 108,
+      "line": "    return tax_num.startswith(\"LV\") and len(tax_num) == 12",
+      "index": 3,
+      "status": "ok_killed"
+    },
+    {
+      "id": 88,
+      "file": "billing/calculator.py",
+      "line_number": 112,
+      "line": "    rate = 0.21 if country.upper() == \"LV\" else 0.20",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 89,
+      "file": "billing/calculator.py",
+      "line_number": 112,
+      "line": "    rate = 0.21 if country.upper() == \"LV\" else 0.20",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 90,
+      "file": "billing/calculator.py",
+      "line_number": 112,
+      "line": "    rate = 0.21 if country.upper() == \"LV\" else 0.20",
+      "index": 2,
+      "status": "ok_killed"
+    },
+    {
+      "id": 91,
+      "file": "billing/calculator.py",
+      "line_number": 112,
+      "line": "    rate = 0.21 if country.upper() == \"LV\" else 0.20",
+      "index": 3,
+      "status": "ok_killed"
+    },
+    {
+      "id": 92,
+      "file": "billing/calculator.py",
+      "line_number": 112,
+      "line": "    rate = 0.21 if country.upper() == \"LV\" else 0.20",
+      "index": 4,
+      "status": "ok_killed"
+    },
+    {
+      "id": 93,
+      "file": "billing/calculator.py",
+      "line_number": 113,
+      "line": "    return _round(net * (1 + rate))",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 94,
+      "file": "billing/calculator.py",
+      "line_number": 113,
+      "line": "    return _round(net * (1 + rate))",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 95,
+      "file": "billing/calculator.py",
+      "line_number": 113,
+      "line": "    return _round(net * (1 + rate))",
+      "index": 2,
+      "status": "ok_killed"
+    },
+    {
+      "id": 96,
+      "file": "billing/calculator.py",
+      "line_number": 117,
+      "line": "    return int(net * LOYALTY_POINT_RATE)",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 97,
+      "file": "billing/calculator.py",
+      "line_number": 121,
+      "line": "    discount = _round(points * 0.01)  # every point = 1 cent",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 98,
+      "file": "billing/calculator.py",
+      "line_number": 121,
+      "line": "    discount = _round(points * 0.01)  # every point = 1 cent",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 99,
+      "file": "billing/calculator.py",
+      "line_number": 121,
+      "line": "    discount = _round(points * 0.01)  # every point = 1 cent",
+      "index": 2,
+      "status": "ok_killed"
+    },
+    {
+      "id": 100,
+      "file": "billing/calculator.py",
+      "line_number": 122,
+      "line": "    return max(0.0, _round(gross - discount))",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 101,
+      "file": "billing/calculator.py",
+      "line_number": 122,
+      "line": "    return max(0.0, _round(gross - discount))",
+      "index": 1,
+      "status": "ok_killed"
+    },
+    {
+      "id": 102,
+      "file": "billing/calculator.py",
+      "line_number": 129,
+      "line": "def round_money(value: float, decimals: int = 2) -> float:",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 103,
+      "file": "billing/calculator.py",
+      "line_number": 130,
+      "line": "    return float(Decimal(str(value)).quantize(Decimal((0, (1,), -decimals)), rounding=ROUND_HALF_UP))",
+      "index": 0,
+      "status": "bad_survived"
+    },
+    {
+      "id": 104,
+      "file": "billing/calculator.py",
+      "line_number": 130,
+      "line": "    return float(Decimal(str(value)).quantize(Decimal((0, (1,), -decimals)), rounding=ROUND_HALF_UP))",
+      "index": 1,
+      "status": "bad_survived"
+    },
+    {
+      "id": 105,
+      "file": "billing/calculator.py",
+      "line_number": 130,
+      "line": "    return float(Decimal(str(value)).quantize(Decimal((0, (1,), -decimals)), rounding=ROUND_HALF_UP))",
+      "index": 2,
+      "status": "ok_killed"
+    },
+    {
+      "id": 106,
+      "file": "billing/calculator.py",
+      "line_number": 134,
+      "line": "    return date.weekday() >= 5",
+      "index": 0,
+      "status": "ok_killed"
+    },
+    {
+      "id": 107,
+      "file": "billing/calculator.py",
+      "line_number": 134,
+      "line": "    return date.weekday() >= 5",
+      "index": 1,
+      "status": "ok_killed"
+    }
+  ],
+  "non_killed_mutants": [
+    {
+      "id": 21,
+      "file": "billing/calculator.py",
+      "line_number": 26,
+      "line": "    return float(Decimal(str(value)).quantize(Decimal(\"0.01\"), rounding=ROUND_HALF_UP))",
+      "index": 0,
+      "status": "ok_suspicious",
+      "diff": "--- billing/calculator.py\n+++ billing/calculator.py\n@@ -24,7 +24,7 @@\n }\n \n def _round(value: float) -> float:\n-    return float(Decimal(str(value)).quantize(Decimal(\"0.01\"), rounding=ROUND_HALF_UP))\n+    return float(Decimal(str(value)).quantize(Decimal(\"XX0.01XX\"), rounding=ROUND_HALF_UP))\n \n # 1\n def price_with_tax(net: float) -> float:\n\n"
+    },
+    {
+      "id": 28,
+      "file": "billing/calculator.py",
+      "line_number": 36,
+      "line": "    disc = COUPON_CODES.get(coupon.upper() if coupon else \"\", 0.0)",
+      "index": 0,
+      "status": "bad_survived",
+      "diff": "--- billing/calculator.py\n+++ billing/calculator.py\n@@ -34,7 +34,7 @@\n \n # 2\n def apply_coupon(gross: float, coupon: str | None = None) -> float:\n-    disc = COUPON_CODES.get(coupon.upper() if coupon else \"\", 0.0)\n+    disc = COUPON_CODES.get(coupon.upper() if coupon else \"XXXX\", 0.0)\n     return _round(gross * (1 - disc))\n \n # 3\n\n"
+    },
+    {
+      "id": 103,
+      "file": "billing/calculator.py",
+      "line_number": 130,
+      "line": "    return float(Decimal(str(value)).quantize(Decimal((0, (1,), -decimals)), rounding=ROUND_HALF_UP))",
+      "index": 0,
+      "status": "bad_survived",
+      "diff": "--- billing/calculator.py\n+++ billing/calculator.py\n@@ -128,7 +128,7 @@\n \n # 19\n def round_money(value: float, decimals: int = 2) -> float:\n-    return float(Decimal(str(value)).quantize(Decimal((0, (1,), -decimals)), rounding=ROUND_HALF_UP))\n+    return float(Decimal(str(value)).quantize(Decimal((1, (1,), -decimals)), rounding=ROUND_HALF_UP))\n \n # 20\n def is_weekend_rate(date: datetime) -> bool:\n\n"
+    },
+    {
+      "id": 104,
+      "file": "billing/calculator.py",
+      "line_number": 130,
+      "line": "    return float(Decimal(str(value)).quantize(Decimal((0, (1,), -decimals)), rounding=ROUND_HALF_UP))",
+      "index": 1,
+      "status": "bad_survived",
+      "diff": "--- billing/calculator.py\n+++ billing/calculator.py\n@@ -128,7 +128,7 @@\n \n # 19\n def round_money(value: float, decimals: int = 2) -> float:\n-    return float(Decimal(str(value)).quantize(Decimal((0, (1,), -decimals)), rounding=ROUND_HALF_UP))\n+    return float(Decimal(str(value)).quantize(Decimal((0, (2,), -decimals)), rounding=ROUND_HALF_UP))\n \n # 20\n def is_weekend_rate(date: datetime) -> bool:\n\n"
+    }
+  ]
+}
